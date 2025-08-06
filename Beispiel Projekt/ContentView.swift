@@ -1,7 +1,7 @@
 import SwiftUI
 
 enum EmojiCategory: String, CaseIterable {
-    case 👍🏻, 👌🏻, 🚀
+    case 🔝, 👍🏻, 👌🏻, 🚀
 }
 
 let button = UIButton(type: .system)
@@ -22,12 +22,10 @@ struct ContentView: View {
                 }
                 .pickerStyle(.palette)
                 .padding()
-                
             }
             .navigationTitle("Simple App")
             .padding()
         }
-        
     }
 }
 
