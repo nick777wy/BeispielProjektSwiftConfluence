@@ -7,7 +7,7 @@ enum EmojiCategory: String, CaseIterable {
 let button = UIButton(type: .system)
 
 struct ContentView: View {
-    @State var selected: EmojiCategory = .👍🏻
+    @State var selected: EmojiCategory = .🔝
     
     var body: some View {
         NavigationStack {
